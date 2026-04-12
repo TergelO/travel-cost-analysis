@@ -1,21 +1,17 @@
-# International Travel Cost Optimization
+# Chicago Group Travel Cost Analysis
 
-## Overview
-This project analyzes travel options from Mongolia to the United States to determine the most cost-efficient plan for a family trip.
+Analyzed 30 years of US domestic flight fare data (1993–2024) to find the most cost-efficient trip for a group of 7 people traveling from Chicago.
 
-## Options Compared
-- Chicago Only
-- Chicago + Vegas + LA
-- Chicago + Orlando
+## Key Findings
+- Chicago to Orlando is cheapest — avg $2,154 for 7 people round-trip
+- Chicago to LA is most expensive — avg $3,197 for 7 people round-trip
+- Q3 (July–September) is consistently the cheapest quarter to fly
 
-## Tools Used
-- Python (Pandas)
-- Matplotlib
+## Tools
+Python, Pandas, Matplotlib, Tableau Public
 
-## Key Insights
-- Chicago Only is the most cost-efficient option
-- Multi-city trips significantly increase total cost
-- There is a trade-off between cost and travel experience
+## Dashboard
+[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/tergel.otgonbaatar/viz/ChicagoTravelCostAnalysis/ChicagoGroupTravelCostAnalysis19932024)
 
-## Author
-Tergel Otgonbaatar
+## Data Source
+[US Airline Flight Routes and Fares 1993–2024](https://www.kaggle.com/datasets/bhavikjikadara/us-airline-flight-routes-and-fares-1993-2024)
